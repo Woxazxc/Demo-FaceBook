@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;;
+}
+li, ul{
+    list-style: none;   
+}
+body{
+  height: 100%;
+  font-family: "Open Sans", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+main{
+    display: flex;
+    height: ;
+}
+.section__left{
+background-color: white;
+width: 25%;
+height: 550px;
+}
+.section__center{
+background-color: silver;
+width: 50%;
+}
+.section__right{
+background-color:rgb(255, 255, 255);
+width: 25%;
+height: 550px;
+}
+/* ============================= Header-Start =========================== */
+.header{
+    height: 70px;
+    width: 100%;
+    box-shadow: 0 0 20px silver;
+}
+.header {
+    box-shadow: 0 0  20px silver;
+}
+.container {
+        box-shadow: 0 0 20px silver;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.header__logo {
+}
+.logotip {
+       vertical-align: middle;
+}
+.header__search {
+ 
+}
+.search {
+    vertical-align: middle;
+    border: 1px solid black;
+    border-radius: 10px;   
+    margin-left: 5px;
+    text-align: center;
+    height: 20px;
+}
+.header__menu {
+    align-items: center;
+    display: flex;
+    gap: 60px;
+}
+
+.header__items {
+      align-items: center;
+size: 65px;
+
+}
+.header__items:hover {
+    transition: 0.5s;
+    align-items: center;
+    border-bottom: 2px solid #1877F2;
+    width: 30px;
+    vertical-align: middle;
+
+}
+.header__item {
+}
+.header__profile {
+}
+/* ============================= Header-Finish =========================== */
+/* ============================= Main-Left-Start =========================== */
+.section__left {
+    padding: 20px;
+}
+.container__left {
+}
+.left__items {
+      font-family: "Open Sans", sans-serif;
+}
+.left__btn {
+    display: flex;
+    justify-content: center;
+}
+.l__button {
+        border: 1px solid #1877F2;
+    color: white;
+    background-color: #1877F2;
+    border-radius: 5px;
+    padding: 5px;
+    height: 70px;
+    width: 150px;
+ 
+}
+.left__webs {
+    top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    vertical-align: middle;
+}
+.left__web__items {
+     vertical-align: middle;
+    display: flex;
+    gap: 5px;
+}
+.left__web__items__img {
+}
+.left__reklama {
+      font-family: "Open Sans", sans-serif;
+}
+.reklama__title {
+      font-family: "Open Sans", sans-serif;
+}
+.reklamalar {
+      font-family: "Open Sans", sans-serif;
+}
+.reklama__ads {
+       vertical-align: middle;
+    display: flex;
+    gap: 5px;
+      font-family: "Open Sans", sans-serif;
+}
+.reklama__img {
+       vertical-align: middle;
+    display: flex;
+    gap: 5px;
+}
+
+/* ============================= Main-Left-Finish =========================== */
+/* ============================= Main-Center-Start =========================== */
+.section__center {
+    padding: 20px;
+    background-color: silver;
+}
+
+.container__center {
+        overflow: auto;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px white;
+    width: 100%;
+    padding: 25px 10px;
+   
+}
+.stories {
+box-shadow: 0 0 10px silver;
+    
+}
+.orqa__fon{
+    display: flex;
+    overflow: auto;
+    gap :10px;
+
+}
+.story {
+    
+}
+.story__img-1{
+    padding: 5px;
+    width: 160px;
+height: 172px;
+    border-radius: 10px;
+
+}
+.story__img {
+}
+.story__account {
+    vertical-align: middle;
+    display: flex;
+}
+.story__avatar {
+    vertical-align: middle;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.story__nikname {
+    margin-left: 5px;
+    vertical-align: middle;
+    font-size: 15px;
+}
+/* ============================= Main-Center-Finish =========================== */
+/* ============================= Main-Center-Part-Middle-Start =========================== */
+.center__box {
+    background-color: white;
+    padding: 20px 20px;
+    border-radius: 10px;
+}
+.center__box__items {
+}
+.center__logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.center__logo__avatar {
+}
+.center__input {
+    width: 80%;
+    height: 40px;
+    border-radius: 20px;
+    border: 1px solid silver;
+    padding-left: 20px
+
+}
+.hr {
+align-items: center;
+display: flex;
+width: 500px;
+}
+.center__webs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.center__web {
+    display: flex;
+    gap: 10px
+    ;
+     align-items: center;
+}
+.center__web__img {
+    align-items: center;
+}
+/* ============================= Main-Center-Part-Middle-Finish =========================== */
+/* ============================= Main-Center-Part-Bottom-Start =========================== */
+.center__posts {
+    margin-top: 20px;
+    overflow: auto;
+    display: flex;
+    gap: 10px;
+    height: 700px;
+    flex-direction: column;
+}
+.center__post {
+    box-shadow: 0 0 20px silver;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.post__nikname {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.post__logo {
+}
+.post_nik {
+}
+.post__tritochka {
+    display: flex;
+    justify-content: end;
+    
+}
+.post__tochka {
+    
+}
+.post__stories {
+}
+.post__story {
+    box-shadow: 0 0 10px silver;
+    border-radius: 10px;
+}
+/* ============================= Main-Right-Start =========================== */
+.section__right {
+    padding: 5px;
+}
+.fried__sheep {
+    
+}
+.fried__text {
+    display: flex;
+    justify-content: space-between;
+}
+.fried__bold {
+}
+.fried__see {
+}
+.fried__confirm {
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgba(194, 194, 194, 0.327);
+}
+.fried__accaunt {
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+.fried__accaunt__niks {
+    display: flex;
+    gap: 180px;
+}
+.accaunt__nikname {
+}
+.fried__hour {
+    color: rgb(74, 74, 74);
+}
+.fried__buttons {
+    margin-top: 10px;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+}
+.fried__btn__confirm {
+    background-color: #1877F2;
+    color: white;
+    border: 1px solid #1877F2;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-right: 10px;
+    width: 140px;
+    height: 35px;
+}
+.fried__btn__delete {
+    background-color: white;
+    color: black;
+    border: 1px solid silver;
+    border-radius: 5px;
+    padding: 5px 10px;
+    width: 140px;
+    height: 35px;
+}
+/* ============================= Main-Right-Finish =========================== */
+/* ============================= Main-Right-Middle-Start =========================== */
+.contacts__right {
+    padding: 5px;
+}
+.contact__header {
+    display: flex;
+    justify-content: space-between;
+}
+.contact__title {
+}
+.contact__button {
+}
+.contact__main {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.contacts__person__img {
+}
+.contact__name {
+}
+/* ============================= Main-Right-Middle-Finish =========================== */
+/* ============================= Main-Right-Past-Start =========================== */
+.update__right {
+    margin-top: 10px;
+}
+.uptade__title {
+    display: flex;
+    justify-content: space-between;
+}
+.updateh4 {
+}
+.updateP {
+}
+.update__news {
+    margin-top: 5px;
+    display: flex;
+}
+.update__texts{
+    padding: 10px;
+}
+.update__img {
+    margin-top: 12px;
+width: 100px;
+height: 80px;
+}
+.updeta__text__title {
+    font-size: 13px;
+}
+.update__text__lorem {
+    font-size: 13px;
+}
+.update__text__link {
+    font-size: 13px;
+    color: blue;
+}
+.update__img-3{
+    margin-top: 12px;
+width: 100px;
+height: 80px;
+}
+.update__img-4{
+    margin-top: 12px;
+width: 100px;
+height: 80px;
+}
+.update__img-5{
+    margin-top: 12px;
+width: 100px;
+height: 80px;
+}
+.update__img-6{
+    margin-top: 12px;
+width: 100px;
+height: 80px;
+}
+/* ============================= Main-Right-Past-Finish =========================== */
